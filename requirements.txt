@@ -1,0 +1,13 @@
+customtkinter
+CTkMessagebox
+darkdetect
+pillow
+
+# Optional: Drag-and-drop support (Windows only)
+# tkinterdnd2
+
+# Standard library (no install needed):
+# - logging
+# - threading
+# - pathlib
+# - collections
